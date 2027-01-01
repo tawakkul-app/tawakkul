@@ -7,3 +7,6 @@ The mushaf inside the app uses:
 - **Page and line layout data**: [quran-madina-html](https://github.com/tarekeldeeb/quran-madina-html) 2.2.2 by Tarek Eldeeb, "Waqf" General Public License 2.0 (https://github.com/ojuba-org/waqf/tree/master/2.0). `mushaf_build.py` in this repository shows how the data was repacked.
 
 Weather: [MET Norway](https://www.met.no), CC BY 4.0.
+
+
+App icon lettering: Noto Nastaliq Urdu, Google, SIL Open Font License 1.1.
