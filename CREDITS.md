@@ -10,3 +10,5 @@ Weather: [MET Norway](https://www.met.no), CC BY 4.0.
 
 
 App icon lettering: Noto Nastaliq Urdu, Google, SIL Open Font License 1.1.
+
+Places of the line over the prostration words: [DigitalKhatt](https://github.com/DigitalKhatt/digitalkhatt.org) by Amine Anane.
